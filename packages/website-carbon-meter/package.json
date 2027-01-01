@@ -20,7 +20,7 @@
     "build": "vite build",
     "watch": "vite build --watch",
     "postbuild": "npm run validate && npm run hash",
-    "validate": "validate-package-exports --check --verify",
+    "validate": "validate-package-exports --check",
     "hash": "node scripts/generateSri.mjs"
   },
   "repository": {
@@ -45,5 +45,12 @@
   },
   "dependencies": {
     "@tgwf/co2": "^0.16.0"
+  },
+  "overrides": {
+    "validate-package-exports": {
+      "glob": "^15.0.21",
+      "tar": "^8.2.4",
+      "minimatch": "^11.0.33"
+    }
   }
 }

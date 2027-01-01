@@ -18,7 +18,10 @@ export class CarbonMeterBadge extends HTMLElement {
         lastRequest: string,
         isLOD: boolean
     }
-    meter: CarbonMeter;
+    meter: {
+        start(): void;
+        onMetering(listener: (total: number, lastRequest: number) => void): void;
+    };
     tooltip: string;
     numberFormat: Intl.NumberFormat;
 

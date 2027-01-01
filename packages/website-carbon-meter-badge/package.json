@@ -1,6 +1,6 @@
 {
   "name": "website-carbon-meter-badge",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "type": "module",
   "module": "dist/carbon-meter-badge.js",
   "types": "dist/carbon-meter-badge.d.ts",
@@ -52,5 +52,12 @@
   },
   "dependencies": {
     "website-carbon-meter": "^1.0.18"
+  },
+  "overrides": {
+    "validate-package-exports": {
+      "glob": "^15.0.21",
+      "tar": "^8.2.4",
+      "minimatch": "^11.0.33"
+    }
   }
 }

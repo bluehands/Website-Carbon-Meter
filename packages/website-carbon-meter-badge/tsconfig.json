@@ -50,7 +50,7 @@
     "allowJs": true,
     /* Allow JavaScript files to be a part of your program. Use the 'checkJS' option to get errors from these files. */
     "checkJs": false,                                  /* Enable error reporting in type-checked JavaScript files. */
-    // "maxNodeModuleJsDepth": 1,                        /* Specify the maximum folder depth used for checking JavaScript files from 'node_modules'. Only applicable with 'allowJs'. */
+    "maxNodeModuleJsDepth": 1,                           /* Include the JavaScript SDK when resolving its types. */
 
     /* Emit */
     "declaration": true,
