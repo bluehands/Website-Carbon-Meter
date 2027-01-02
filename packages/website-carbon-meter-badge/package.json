@@ -16,7 +16,7 @@
   "web-types": "dist/web-types.json",
   "customElements": "dist/custom-elements.json",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "npm run build && node --test test/*.test.js",
     "build": "tsc && npm run build:bundle",
     "build:bundle": "vite build",
     "postbuild": "npm run validate && npm run analyze && npm run hash",
@@ -42,21 +42,24 @@
   },
   "homepage": "https://github.com/bluehands/Website-Carbon-Meter#readme",
   "devDependencies": {
-    "@custom-elements-manifest/analyzer": "^0.10.3",
-    "custom-element-jet-brains-integration": "^1.6.2",
+    "@custom-elements-manifest/analyzer": "^0.11.0",
+    "custom-element-jet-brains-integration": "^1.8.0",
     "custom-elements-manifest": "^2.1.0",
-    "ssri": "^11.0.0",
-    "typescript": "^5.6.2",
-    "validate-package-exports": "^1.7.2",
-    "vite": "^6.4.6"
+    "ssri": "^14.0.0",
+    "typescript": "^7.1.2",
+    "validate-package-exports": "^1.7.3",
+    "vite": "^8.4.6"
   },
   "dependencies": {
     "website-carbon-meter": "^1.0.18"
   },
   "overrides": {
+    "website-carbon-meter": {
+      "@tgwf/co2": "^0.19.0"
+    },
     "validate-package-exports": {
       "glob": "^15.0.21",
-      "tar": "^8.2.4",
+      "tar": "^8.2.5",
       "minimatch": "^11.0.33"
     }
   }
