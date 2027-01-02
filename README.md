@@ -51,25 +51,6 @@ There are a few properties to adjust the component:
 * label: *(default:* 🌍*)* Change the badge text.
 * tooltip: Set the text which appears on mouse over
 
-#### Publishing the badge
-
-Configure npm trusted publishing for `website-carbon-meter-badge` with the
-repository `bluehands/Website-Carbon-Meter` and workflow filename
-`publish-badge.yml` (without a GitHub environment). Under **Allowed actions**,
-enable **npm publish**; allowing only `npm stage publish` causes a 403
-`OIDC permission denied for this action` error. After updating the npm setting,
-rerun the failed GitHub Actions job.
-
-Update the badge version in
-`packages/website-carbon-meter-badge/package.json` and its lockfile, then publish
-a GitHub release tagged `badge-v<version>`. The workflow also supports manual
-dispatch from `main`. npm does not allow an existing version to be republished.
-
-The badge build uses the published SDK version from its lockfile.
-
-For local builds, use Node.js 24 or newer. Both packages override transitive
-dependencies of `validate-package-exports` to avoid known vulnerabilities; review
-these overrides when updating that tool.
 
 ### Carbon Meter SDK
 
