@@ -1,0 +1,22 @@
+name: Test badge
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/website-carbon-meter-badge
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: packages/website-carbon-meter-badge/package-lock.json
+      - run: npm ci
+      - run: google-chrome --version
+      - run: npm test
