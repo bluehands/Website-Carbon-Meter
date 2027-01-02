@@ -16,7 +16,7 @@
   "web-types": "dist/web-types.json",
   "customElements": "dist/custom-elements.json",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "npm run build && node --test tests/e2e/*.test.mjs",
     "build": "tsc && npm run build:bundle",
     "build:bundle": "vite build",
     "postbuild": "npm run validate && npm run analyze && npm run hash",
