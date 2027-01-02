@@ -16,7 +16,7 @@
     "bundle"
   ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --test test/*.test.js",
     "build": "vite build",
     "watch": "vite build --watch",
     "postbuild": "npm run validate && npm run hash",
@@ -39,17 +39,17 @@
   },
   "homepage": "https://github.com/bluehands/Website-Carbon-Meter#readme",
   "devDependencies": {
-    "ssri": "^11.0.0",
-    "validate-package-exports": "^1.7.2",
-    "vite": "^6.4.6"
+    "ssri": "^14.0.0",
+    "validate-package-exports": "^1.7.3",
+    "vite": "^8.4.6"
   },
   "dependencies": {
-    "@tgwf/co2": "^0.16.0"
+    "@tgwf/co2": "^0.19.0"
   },
   "overrides": {
     "validate-package-exports": {
       "glob": "^15.0.21",
-      "tar": "^8.2.4",
+      "tar": "^8.2.5",
       "minimatch": "^11.0.33"
     }
   }

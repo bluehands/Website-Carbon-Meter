@@ -4,7 +4,7 @@ import pkg from './package.json' with { type: "json" };
 
 export default defineConfig({
     build: {
-        target: 'modules',
+        target: 'es2020',
         emptyOutDir: true,
         outDir: 'bundle',
         minify: true,
